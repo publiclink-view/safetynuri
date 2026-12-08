@@ -1604,12 +1604,29 @@
 }
 
 .sub09-table tbody td:nth-child(3) {
-    width: 33%;
+    width: 31%;
 }
 
 .sub09-table tbody td:nth-child(4) {
     width: 1%;
     white-space: nowrap;
+}
+
+.sub09-table thead th:nth-child(5) {
+    white-space: nowrap;
+}
+
+.sub09-table tbody td:nth-child(5) {
+    width: 1%;
+    padding: 0.5rem;
+}
+
+.sub09-qr {
+    display: block;
+    width: 4.5rem;
+    max-width: none;
+    height: auto;
+    margin: 0 auto;
 }
 
 .sub09-world {
