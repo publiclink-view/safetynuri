@@ -1567,7 +1567,7 @@
 
 .sub09-table {
     width: 100%;
-    min-width: 40rem;
+    min-width: 48rem;
     border: 0.0625rem solid #000;
     border-collapse: collapse;
     font-size: 1.0625rem;
@@ -1583,27 +1583,33 @@
     letter-spacing: -0.03em;
 }
 
+.sub09-table td {
+    font-weight: 400;
+}
+
 .sub09-table thead th {
     font-size: 1.1875rem;
     background: #dcdde1;
 }
 
 .sub09-table tbody th,
-.sub09-table tbody td:last-child {
+.sub09-table tbody td:nth-child(2),
+.sub09-table tbody td:nth-child(3) {
     text-align: left;
 }
 
 .sub09-table tbody th {
-    width: 22%;
+    width: 12%;
     padding-left: 0.9rem;
 }
 
-.sub09-table tbody td:nth-child(2) {
-    width: 24%;
+.sub09-table tbody td:nth-child(3) {
+    width: 33%;
 }
 
-.sub09-table tbody td:nth-child(3) {
-    width: 14%;
+.sub09-table tbody td:nth-child(4) {
+    width: 1%;
+    white-space: nowrap;
 }
 
 .sub09-world {
