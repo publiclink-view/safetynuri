@@ -1229,8 +1229,38 @@
     margin-top: 0;
 }
 
+.sub07-key {
+    margin-top: 2rem;
+    position: relative;
+    padding: 1.5rem 1.25rem 1rem;
+    background: #ebebed;
+    border-radius: 0.9rem;
+}
+
+.sub07-keytag {
+    position: absolute;
+    top: -0.95rem;
+    left: 0;
+    padding: 0.1rem 1rem;
+    color: #fff;
+    font-size: 0.875rem;
+    font-weight: 600;
+    line-height: 1.5;
+    background: #243b53;
+    border-radius: 62.4375rem;
+}
+
+.sub07-text .sub07-key p {
+    margin: 0;
+    color: #243b53;
+    font-size: 0.9375rem;
+    font-weight: 700;
+    line-height: 2;
+    letter-spacing: -0.03em;
+}
+
 .sub07-keylink {
-    margin-top: 1.5rem;
+    margin-top: 0.6rem;
     padding: 0.2rem 1rem;
     width: fit-content;
     display: flex;
