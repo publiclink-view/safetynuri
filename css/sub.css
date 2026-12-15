@@ -1275,6 +1275,10 @@
     border-radius: 62.4375rem;
 }
 
+.sub07-text>.sub07-keylink {
+    margin-top: 1.5rem;
+}
+
 .sub07-keylink span {
     width: 1em;
     aspect-ratio: 1;
