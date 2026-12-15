@@ -60,6 +60,18 @@
     z-index: 1;
 }
 
+.hero-disclaimer {
+    position: absolute;
+    top: clamp(0.75rem, 1.5vw, 1.75rem);
+    right: clamp(1rem, 2vw, 2.5rem);
+    z-index: 2;
+    font-size: clamp(0.5625rem, 0.75vw, 0.875rem);
+    font-weight: 500;
+    line-height: 1.4;
+    text-align: right;
+    text-shadow: 0 0.0625rem 0.375rem rgba(0, 0, 0, 0.7);
+}
+
 .article-label {
     display: inline-block;
     padding: 0.22em 1.4em;
@@ -1213,8 +1225,12 @@
     letter-spacing: -0.02em;
 }
 
+.sub07-text>p+p {
+    margin-top: 0;
+}
+
 .sub07-key {
-    margin-top: 1.3rem;
+    margin-top: 2rem;
     position: relative;
     padding: 1.5rem 1.25rem 1rem;
     background: #ebebed;
